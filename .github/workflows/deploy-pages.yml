@@ -98,7 +98,7 @@ jobs:
           grep -Fq "assets/struktur.webp" /tmp/bewa-index.html
           grep -Fq "noindex,nofollow,noarchive" /tmp/bewa-index.html
           curl --retry 5 --retry-all-errors --retry-delay 4 -fsSL "$BASE/assets/styles.css" -o /tmp/bewa-styles.css
-          grep -Fq "hero.webp" /tmp/bewa-styles.css
+          grep -Fq "assets/hero.webp" /tmp/bewa-index.html
           for file in leistungen.html kontakt.html assets/script.js assets/favicon.svg; do
             echo "Checking BEWA $file"
             curl --retry 5 --retry-all-errors --retry-delay 3 -fsSL "$BASE$file" -o /dev/null
