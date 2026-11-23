@@ -56,3 +56,30 @@ jobs:
           grep -Fq "assets/metalldach.webp" /tmp/mayer-services.html
           grep -Fq "assets/falzdetail.webp" /tmp/mayer-services.html
           echo "VERIFIED LIVE: $BASE"
+      - name: Verify Santoro photo demo
+        shell: bash
+        run: |
+          set -euo pipefail
+          BASE="https://kemcap.github.io/kemcap-creaid-demos/santoro-dach/"
+          echo "Check Santoro customer-facing photo demo: $BASE"
+          curl --retry 8 --retry-all-errors --retry-delay 4 --connect-timeout 15 --max-time 25 -fsSL "$BASE" -o /tmp/santoro-index.html
+          grep -Fq "Santoro GmbH" /tmp/santoro-index.html
+          grep -Fq "assets/steildach.webp" /tmp/santoro-index.html
+          grep -Fq "assets/flachdach.webp" /tmp/santoro-index.html
+          grep -Fq "assets/waermeschutz.webp" /tmp/santoro-index.html
+          grep -Fq "assets/blecharbeiten.webp" /tmp/santoro-index.html
+          curl --retry 5 --retry-all-errors --retry-delay 4 -fsSL "$BASE/assets/styles.css" -o /tmp/santoro-styles.css
+          grep -Fq "hero.webp" /tmp/santoro-styles.css
+          for file in leistungen.html kontakt.html assets/script.js assets/favicon.svg; do
+            curl --retry 5 --retry-all-errors --retry-delay 4 -fsSL "$BASE$file" -o /dev/null
+          done
+          for file in hero.webp steildach.webp flachdach.webp waermeschutz.webp blecharbeiten.webp; do
+            echo "Check Santoro image: $file"
+            curl --retry 5 --retry-all-errors --retry-delay 4 -fsSL -D /tmp/santoro-image.headers "$BASE/assets/$file" -o /tmp/santoro-image.bin
+            grep -qi "content-type: image/webp" /tmp/santoro-image.headers
+            test "$(wc -c < /tmp/santoro-image.bin)" -gt 10000
+          done
+          curl -fsSL "$BASE/leistungen.html" -o /tmp/santoro-services.html
+          grep -Fq "assets/steildach.webp" /tmp/santoro-services.html
+          grep -Fq "assets/flachdach.webp" /tmp/santoro-services.html
+          echo "VERIFIED LIVE SANTORO: $BASE"
