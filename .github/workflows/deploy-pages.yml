@@ -83,3 +83,32 @@ jobs:
           grep -Fq "assets/steildach.webp" /tmp/santoro-services.html
           grep -Fq "assets/flachdach.webp" /tmp/santoro-services.html
           echo "VERIFIED LIVE SANTORO: $BASE"
+
+      - name: Verify BEWA photo demo
+        shell: bash
+        run: |
+          set -euo pipefail
+          BASE="https://kemcap.github.io/kemcap-creaid-demos/bewa-maler/"
+          echo "Checking BEWA live demo $BASE"
+          curl --retry 8 --retry-all-errors --retry-delay 4 --connect-timeout 15 --max-time 25 -fsSL "$BASE" -o /tmp/bewa-index.html
+          grep -Fq "BEWA" /tmp/bewa-index.html
+          grep -Fq "assets/interieur.webp" /tmp/bewa-index.html
+          grep -Fq "assets/fassade.webp" /tmp/bewa-index.html
+          grep -Fq "assets/handwerk.webp" /tmp/bewa-index.html
+          grep -Fq "assets/struktur.webp" /tmp/bewa-index.html
+          grep -Fq "noindex,nofollow,noarchive" /tmp/bewa-index.html
+          curl --retry 5 --retry-all-errors --retry-delay 4 -fsSL "$BASE/assets/styles.css" -o /tmp/bewa-styles.css
+          grep -Fq "hero.webp" /tmp/bewa-styles.css
+          for file in leistungen.html kontakt.html assets/script.js assets/favicon.svg; do
+            echo "Checking BEWA $file"
+            curl --retry 5 --retry-all-errors --retry-delay 3 -fsSL "$BASE$file" -o /dev/null
+          done
+          curl -fsSL "$BASE/leistungen.html" -o /tmp/bewa-services.html
+          grep -Fq "assets/fassade.webp" /tmp/bewa-services.html
+          for file in hero.webp interieur.webp fassade.webp handwerk.webp struktur.webp; do
+            echo "Checking BEWA image: $file"
+            curl --retry 5 --retry-all-errors --retry-delay 3 -fsSL -D /tmp/bewa-image.headers "$BASE/assets/$file" -o /tmp/bewa-image.bin
+            grep -qi "content-type: image/webp" /tmp/bewa-image.headers
+            test "$(wc -c < /tmp/bewa-image.bin)" -gt 10000
+          done
+          echo "VERIFIED LIVE BEWA: $BASE"
