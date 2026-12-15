@@ -1,0 +1,25 @@
+{
+  "workflow": "V4.3 (zuletzt belegte Version)",
+  "modus": "A (angenommen)",
+  "version": "V01",
+  "stil": "Editorial Craft",
+  "palette": {
+    "warmweiss": "#F5F1E9",
+    "bordeaux": "#7E2C1F",
+    "blauanthrazit": "#172A35",
+    "holz": "#C69B72"
+  },
+  "typografie": [
+    "Georgia",
+    "Arial"
+  ],
+  "hero": "Split-screen Originalfoto",
+  "effekte": [
+    "sticky header",
+    "hover",
+    "image zoom",
+    "smooth scrolling",
+    "reduced motion"
+  ],
+  "publication": false
+}

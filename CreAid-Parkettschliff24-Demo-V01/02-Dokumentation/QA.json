@@ -1,0 +1,18 @@
+{
+  "pages": 21,
+  "references": 434,
+  "broken_refs": [],
+  "renderings": 105,
+  "render_failures": [],
+  "js_errors": [],
+  "functions": {
+    "Mobile Navigation": true,
+    "Menü Escape": true,
+    "Standortauswahl": true,
+    "Galerie": true,
+    "Galerie Escape": true,
+    "Ratgeberfilter": true,
+    "Leere Suche": true,
+    "Standortseite Auswahl": true
+  }
+}
