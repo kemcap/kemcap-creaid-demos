@@ -1,0 +1,49 @@
+{
+  "style": "Premium Architecture",
+  "palette": [
+    "#eeebe4",
+    "#252824",
+    "#9e6145",
+    "#555852"
+  ],
+  "typography": "Playfair Display / Manrope; System-Fallbacks",
+  "hero": "Fullscreen Image",
+  "layout": "Asymmetrisches Layout",
+  "motion": "Dezent",
+  "enabledEffects": [
+    "Scroll Reveal",
+    "Staggered Animation",
+    "Sticky Header",
+    "Sticky Kontaktbutton",
+    "Image Zoom on Hover",
+    "Microinteractions",
+    "Smooth Scrolling"
+  ],
+  "disabledEffects": [
+    "Parallax",
+    "Scroll Storytelling",
+    "Transparent Header",
+    "Animated Counter",
+    "Text Reveal",
+    "Bild-Masken-Animation",
+    "Magnetic Buttons",
+    "Animierte Linien",
+    "Page Transitions"
+  ],
+  "enabledFeatures": [
+    "Vorher-Nachher-Regler",
+    "Projektgalerie mit Lightbox",
+    "Dachfarben-Sortiment",
+    "Prozess-Timeline",
+    "Teamvorstellung",
+    "FAQ",
+    "Demo-Kontaktformular",
+    "Mobile Schnellkontakt-Leiste"
+  ],
+  "disabledFeatures": [
+    "Karte",
+    "WhatsApp"
+  ],
+  "designApproved": true,
+  "publishApproved": false
+}

@@ -1,0 +1,126 @@
+{
+  "hero": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/4_2_gassert_bild_3_beschichtet.jpg",
+    "width": 1500,
+    "height": 730
+  },
+  "team": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/uploads/2021/04/team.jpeg",
+    "width": 1400,
+    "height": 1150
+  },
+  "detail-vorher": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachbeschichtung/vorher.jpg",
+    "width": 1400,
+    "height": 941
+  },
+  "detail-nachher": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachbeschichtung/nachher.jpg",
+    "width": 1400,
+    "height": 941
+  },
+  "caparol-referenz": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachbeschichtung/caparol_referenz.jpg",
+    "width": 1006,
+    "height": 1200
+  },
+  "schritt-1": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/bearbeitungsschritte/Schwritt_1_vorher_alt.jpg",
+    "width": 1400,
+    "height": 1045
+  },
+  "schritt-2": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/bearbeitungsschritte/Schwritt_2_reinigung.jpg",
+    "width": 1400,
+    "height": 1050
+  },
+  "schritt-3": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/bearbeitungsschritte/Schwritt_3_schutz_2.jpg",
+    "width": 1400,
+    "height": 979
+  },
+  "schritt-4": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/bearbeitungsschritte/Schwritt_4.jpg",
+    "width": 1400,
+    "height": 594
+  },
+  "projekt-1a": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/1_1_beispiel1_waehrend.jpg",
+    "width": 1400,
+    "height": 1050
+  },
+  "projekt-1b": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/1_2_beispiel1_waehrend.jpg",
+    "width": 1400,
+    "height": 1050
+  },
+  "projekt-2a": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/2_1bischweier_vor_der_reinigung.jpg",
+    "width": 1400,
+    "height": 1050
+  },
+  "projekt-2b": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/2_2_bischweier_beschichtet.jpg",
+    "width": 1176,
+    "height": 1200
+  },
+  "projekt-3a": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/3_1_waehrend.jpg",
+    "width": 1400,
+    "height": 1050
+  },
+  "projekt-3b": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/3_2_nachher.jpg",
+    "width": 1400,
+    "height": 1004
+  },
+  "projekt-4a": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/4_1_gassert_bild_1_reinigung.jpg",
+    "width": 1400,
+    "height": 681
+  },
+  "projekt-4b": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/4_2_gassert_bild_3_beschichtet.jpg",
+    "width": 1400,
+    "height": 681
+  },
+  "projekt-5a": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/5_1_dji_0031_11_1_.jpg",
+    "width": 1400,
+    "height": 917
+  },
+  "projekt-5b": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/dachrenovierunguebersicht/5_2_dji_0077_li.jpg",
+    "width": 1400,
+    "height": 960
+  },
+  "produkt": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/farbsortiment/061990_disboroof_408_30_kg.png",
+    "width": 750,
+    "height": 500
+  },
+  "standardfarben": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/farbsortiment/standart.jpg",
+    "width": 750,
+    "height": 500
+  },
+  "sonderfarben": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/gallery/farbsortiment/sonder.jpg",
+    "width": 750,
+    "height": 500
+  },
+  "original-hero": {
+    "file": "website/www.xn--dachbeschichtung-wollenschlger-mtc.de/wp-content/uploads/2021/04/header_bild.png",
+    "width": 1400,
+    "height": 680,
+    "status": "Nicht separat ausgeliefert: durch unverdunkeltes Original-Galeriemotiv desselben Hauses ersetzt."
+  },
+  "standardfarben-ausschnitt": {
+    "source": "standardfarben.webp",
+    "note": "Randbeschnitt; unveränderte Originalfarbkarte in Lightbox"
+  },
+  "sonderfarben-ausschnitt": {
+    "source": "sonderfarben.webp",
+    "note": "Randbeschnitt; unveränderte Originalfarbkarte in Lightbox"
+  }
+}
