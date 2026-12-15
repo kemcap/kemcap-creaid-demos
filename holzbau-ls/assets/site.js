@@ -1,0 +1,6 @@
+'use strict';
+const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav');
+if(toggle&&nav){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open);});document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}});}
+const dialog=document.querySelector('.gallery-dialog');if(dialog){const picture=dialog.querySelector('img');document.querySelectorAll('[data-gallery]').forEach(b=>b.addEventListener('click',()=>{picture.src=b.dataset.gallery;picture.alt=b.querySelector('img').alt;dialog.showModal();}));dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});}
+const form=document.querySelector('#demo-form');if(form){form.addEventListener('submit',e=>{e.preventDefault();if(form.reportValidity())document.querySelector('#form-status').textContent='Die Eingaben sind vollständig. Dies ist eine lokale Demo – es wurde nichts gesendet oder gespeichert.';});}
+if(form)form.querySelector('[data-test-submit]').disabled=false;
