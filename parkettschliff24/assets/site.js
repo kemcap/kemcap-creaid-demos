@@ -1,0 +1,10 @@
+'use strict';
+const menu=document.querySelector('.menu'),nav=document.querySelector('#nav');
+menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu?.getAttribute('aria-expanded')==='true'){menu.setAttribute('aria-expanded','false');nav.classList.remove('open');menu.focus()}});
+const form=document.querySelector('#finder'),city=document.querySelector('#city'),result=document.querySelector('#result');
+function choose(){if(!city||!city.value)return; const name=city.selectedOptions[0].textContent; const link=document.createElement('a');link.href='https://www.parkettschliff24.de/'+city.value+'.html';link.target='_blank';link.rel='noopener noreferrer';link.textContent='Original-Standortseite '+name+' öffnen ↗';result.replaceChildren(document.createTextNode('Ausgewählt: '+name+' · '),link)}
+form?.addEventListener('submit',e=>{e.preventDefault();choose()});city?.addEventListener('change',()=>{result.textContent='Standort ausgewählt. Bitte bestätigen.'});
+if(city){const preset=new URLSearchParams(location.search).get('stadt');if([...city.options].some(o=>o.value===preset&&preset)){city.value=preset;choose()}}
+const search=document.querySelector('#search');search?.addEventListener('input',()=>{let count=0;const query=search.value.trim().toLocaleLowerCase('de');document.querySelectorAll('.articlecard').forEach(card=>{card.hidden=!card.textContent.toLocaleLowerCase('de').includes(query);if(!card.hidden)count++});document.querySelector('#empty').hidden=count!==0});
+const dialog=document.querySelector('#lightbox');let previous;document.querySelectorAll('[data-photo]').forEach(btn=>btn.addEventListener('click',()=>{previous=btn;const photo=dialog.querySelector('img');photo.src=btn.dataset.photo;photo.alt=btn.querySelector('img').alt;dialog.showModal()}));dialog?.querySelector('.close')?.addEventListener('click',()=>dialog.close());dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialog?.addEventListener('close',()=>previous?.focus());
